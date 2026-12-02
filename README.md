@@ -4,6 +4,7 @@ An AI-powered Hindi Script-to-Video Generator built using Python, Streamlit, Edg
 
 This application converts Hindi text scripts into complete landscape videos with AI-generated voiceovers, subtitles, colourful visual backgrounds, background music, and smooth transitions.
 
+Run The App : https://aiscripttovideo-etfuk9mmcmht4ecy4rdf5g.streamlit.app/
 ## ✨ Features
 
 - **Script Upload:** Upload Hindi scripts in TXT or DOCX format.
