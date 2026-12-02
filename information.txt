@@ -1,0 +1,33 @@
+AI_Script_To_Video/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── data/
+│   ├── input_scripts/
+│   ├── stock_videos/
+│   ├── stock_images/
+│   └── music/
+│
+├── src/
+│   ├── __init__.py
+│   ├── script_reader.py
+│   ├── script_analyzer.py
+│   ├── scene_generator.py
+│   ├── voice_generator.py
+│   ├── visual_selector.py
+│   ├── subtitle_generator.py
+│   ├── audio_processor.py
+│   └── video_editor.py
+│
+├── output/
+│   ├── audio/
+│   ├── subtitles/
+│   ├── scenes/
+│   └── final_videos/
+│
+└── assets/
+    ├── intro/
+    └── outro/

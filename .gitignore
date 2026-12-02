@@ -1,0 +1,15 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+# Generated output
+output/audio/
+output/subtitles/
+output/scenes/
+output/final_videos/
+
+# Personal scripts
+data/input_scripts/
