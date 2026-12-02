@@ -127,7 +127,7 @@ class VideoGenerator:
 
             subtitle_filter = (
                 f"subtitles='{subtitle_file}':"
-                "force_style='FontName=Nirmala UI,"
+                "force_style='FontName=Noto Sans Devanagari,"
                 "FontSize=38,"
                 "PrimaryColour=&H00FFFFFF,"
                 "OutlineColour=&H00000000,"
