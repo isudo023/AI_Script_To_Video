@@ -13,3 +13,5 @@ output/final_videos/
 
 # Personal scripts
 data/input_scripts/
+output/videos/ 
+output/images/
